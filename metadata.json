@@ -1,0 +1,6 @@
+{
+  "name": "الغد المدرسي",
+  "description": "نظام متوسطة الغد المبارك للبنين لإدارة الدرجات والحضور والامتحانات والتبليغات مع العمل دون إنترنت والمزامنة السحابية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

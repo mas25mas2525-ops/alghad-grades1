@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle white crest circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,29 L78,41 L54,53 L30,41 Z" />
+    <!-- Graduation cap base -->
+    <path
+        android:fillColor="#CCFBF1"
+        android:pathData="M39,47.5 L54,55 L69,47.5 L69,58 C69,62 62,65.5 54,65.5 C46,65.5 39,62 39,58 Z" />
+    <!-- Tassel cord & dot in warm gold -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M75,42.5 L77.5,42.5 L77.5,58 L75,58 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M76.25,57 A3.2,3.2 0 1,1 76.24,57 Z" />
+    <!-- Open book base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,68.5 C46,65.5 37.5,66.5 32,69 L32,76.5 C37.5,74.2 46,73.5 53,76.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,68.5 C62,65.5 70.5,66.5 76,69 L76,76.5 C70.5,74.2 62,73.5 55,76.5 Z" />
+    <!-- Gold spine accent -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M53,68.5 L55,68.5 L55,77.5 L53,77.5 Z" />
+</vector>
